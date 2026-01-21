@@ -1,0 +1,10 @@
+# Project place file
+/mm2 dream game.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+sourcemap.json
+Packages/
+wally.lock
